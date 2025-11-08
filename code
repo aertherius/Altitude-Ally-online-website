@@ -1,0 +1,5 @@
+git init
+git add .
+git commit -m "Deploy Altitude Ally"
+git remote add origin https://github.com/YOUR_USERNAME/altitude-ally.git
+git push -u origin main
